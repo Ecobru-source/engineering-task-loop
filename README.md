@@ -53,6 +53,6 @@
 
 ## 安装
 
-[下载 v0.4.0-rc.3 ZIP](https://github.com/Ecobru-source/engineering-task-loop/archive/refs/tags/v0.4.0-rc.3.zip)。解压后，将含有 `SKILL.md` 的目录改名为 `engineering-task-loop`。个人安装放入 `~/.codex/skills/`，项目安装放入工程的 `.agents/skills/`，然后开启新会话。
+[下载 v0.4.0-rc.3 安装包](https://github.com/Ecobru-source/engineering-task-loop/releases/download/v0.4.0-rc.3/engineering-task-loop-0.4.0-rc.3.zip)，直接解压到 `~/.codex/skills/`，然后开启新会话。项目级安装请解压到工程的 `.agents/skills/`。
 
 [GitHub 仓库](https://github.com/Ecobru-source/engineering-task-loop) · [完整技能规则](https://github.com/Ecobru-source/engineering-task-loop/blob/main/SKILL.md) · [当前预发布版](https://github.com/Ecobru-source/engineering-task-loop/releases/tag/v0.4.0-rc.3)
